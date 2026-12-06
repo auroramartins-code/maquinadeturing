@@ -1,0 +1,6 @@
+#Adiciona dois 1 no final da palavra composta de 1's no formato B111111...
+q1 B R q2
+q2 1 R q2
+q2 B 1 q3
+q3 1 R q3
+q3 B 1 q1

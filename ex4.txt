@@ -1,0 +1,11 @@
+# Soma x+y no formato BxBy em que x e y são formados por 1's
+q1 B R q2
+q2 1 R q2
+q2 B 1 q3
+q3 1 R q3
+q3 B L q4
+q4 1 B q4_step
+q4_step B L q5
+q5 1 B q5_step
+q5_step B L q6
+q6 1 L q6
